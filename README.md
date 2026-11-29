@@ -2,6 +2,8 @@
 
 A taste engine. Name things you love from a curated catalog of movies, albums, books, and restaurants, and Palate builds a taste profile, recommends twelve new picks with specific explanations, and renders a shareable taste card with a fingerprint, an archetype, and your top taste signals.
 
+For how the system works in detail (component map, the embedding and profile math, the recommendation and explanation pipelines, the card rules, state, tests, and how to extend it), see [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Run it
 
 Requirements: Python 3.10 or newer. Nothing else. No pip install, no build step, no API key.
@@ -73,4 +75,4 @@ python3 scripts/validate_catalog.py
 
 ## File layout
 
-See PLAN.md for the full specification this project was built from, including the build log at the end, and DESIGN.md for the visual specification.
+See ARCHITECTURE.md for the deep dive into the code as built, PLAN.md for the full specification this project was built from, including the build log at the end, and DESIGN.md for the visual specification.
