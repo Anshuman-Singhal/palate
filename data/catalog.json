@@ -1,0 +1,5565 @@
+{
+  "items": [
+    {
+      "id": "mov-seven-samurai",
+      "title": "Seven Samurai",
+      "creator": "Akira Kurosawa",
+      "year": 1954,
+      "category": "movies",
+      "description": "Farmers hire seven masterless warriors to defend their village from bandits, and the film balances large battles with quiet scenes of class, duty, hunger, and the cost of violence.",
+      "tags": [
+        "epic-scale",
+        "ensemble",
+        "classic-form",
+        "atmospheric"
+      ],
+      "themes": [
+        {
+          "name": "survival",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.6,
+        "complexity": 0.7,
+        "darkness": 0.5,
+        "playfulness": 0.2,
+        "nostalgia": 0.4,
+        "pace": 0.5,
+        "intimacy": 0.4
+      },
+      "era": "era-pre70",
+      "setting": [
+        "rural",
+        "wilderness"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-bicycle-thieves",
+      "title": "Bicycle Thieves",
+      "creator": "Vittorio De Sica",
+      "year": 1948,
+      "category": "movies",
+      "description": "A poor father and his young son search Rome for a stolen bicycle he needs for work, moving through postwar streets where small kindnesses and indifference sit side by side.",
+      "tags": [
+        "raw",
+        "character-driven",
+        "melancholic",
+        "historical"
+      ],
+      "themes": [
+        {
+          "name": "father-son",
+          "weight": 1.0
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.6,
+        "complexity": 0.4,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.3,
+        "intimacy": 0.8
+      },
+      "era": "era-pre70",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "mov-2001-a-space-odyssey",
+      "title": "2001: A Space Odyssey",
+      "creator": "Stanley Kubrick",
+      "year": 1968,
+      "category": "movies",
+      "description": "A voyage toward Jupiter after the discovery of a mysterious object, told largely through images and music, with long silences, precise machines, and questions about evolution and consciousness.",
+      "tags": [
+        "high-concept",
+        "visual-first",
+        "minimalist",
+        "experimental",
+        "futuristic"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.1,
+        "complexity": 0.9,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.3,
+        "pace": 0.1,
+        "intimacy": 0.2
+      },
+      "era": "era-pre70",
+      "setting": [
+        "otherworld"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "mov-the-godfather",
+      "title": "The Godfather",
+      "creator": "Francis Ford Coppola",
+      "year": 1972,
+      "category": "movies",
+      "description": "The youngest son of a crime family is drawn slowly into its rituals and violence, in a shadowed story about loyalty, succession, and the price of protecting your own.",
+      "tags": [
+        "character-driven",
+        "classic-form",
+        "atmospheric",
+        "ensemble"
+      ],
+      "themes": [
+        {
+          "name": "family-bonds",
+          "weight": 1.0
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.4,
+        "complexity": 0.7,
+        "darkness": 0.8,
+        "playfulness": 0.1,
+        "nostalgia": 0.6,
+        "pace": 0.3,
+        "intimacy": 0.6
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "mov-alien",
+      "title": "Alien",
+      "creator": "Ridley Scott",
+      "year": 1979,
+      "category": "movies",
+      "description": "A commercial crew answers a distant signal and takes an unwanted passenger aboard, in a slow, industrial nightmare of cramped corridors, corporate orders, and a creature that keeps changing.",
+      "tags": [
+        "atmospheric",
+        "high-concept",
+        "challenging",
+        "visual-first"
+      ],
+      "themes": [
+        {
+          "name": "survival",
+          "weight": 1.0
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.9,
+        "warmth": 0.1,
+        "complexity": 0.5,
+        "darkness": 0.9,
+        "playfulness": 0.0,
+        "nostalgia": 0.3,
+        "pace": 0.4,
+        "intimacy": 0.5
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-blade-runner",
+      "title": "Blade Runner",
+      "creator": "Ridley Scott",
+      "year": 1982,
+      "category": "movies",
+      "description": "A detective hunts artificial humans in a rain soaked future Los Angeles, where memory, photographs, and short lifespans blur the line between the hunter and the hunted.",
+      "tags": [
+        "atmospheric",
+        "futuristic",
+        "philosophical",
+        "visual-first",
+        "melancholic"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.3,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.6,
+        "pace": 0.3,
+        "intimacy": 0.5
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-the-princess-bride",
+      "title": "The Princess Bride",
+      "creator": "Rob Reiner",
+      "year": 1987,
+      "category": "movies",
+      "description": "A grandfather reads a tale of fencing, giants, pirates, and true love to his grandson, in a warm adventure that winks at fairy tales while believing in them completely.",
+      "tags": [
+        "humorous",
+        "romantic",
+        "comfort",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.3,
+        "darkness": 0.2,
+        "playfulness": 0.9,
+        "nostalgia": 0.8,
+        "pace": 0.6,
+        "intimacy": 0.6
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "coastal",
+        "wilderness"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-pulp-fiction",
+      "title": "Pulp Fiction",
+      "creator": "Quentin Tarantino",
+      "year": 1994,
+      "category": "movies",
+      "description": "Hit men, a boxer, and a pair of diner robbers cross paths in Los Angeles, in looping conversations about burgers, foot massages, luck, and second chances that turn violent without warning.",
+      "tags": [
+        "nonlinear",
+        "dialogue-heavy",
+        "ensemble",
+        "maximalist"
+      ],
+      "themes": [
+        {
+          "name": "power",
+          "weight": 1.0
+        },
+        {
+          "name": "redemption",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.3,
+        "complexity": 0.7,
+        "darkness": 0.7,
+        "playfulness": 0.7,
+        "nostalgia": 0.6,
+        "pace": 0.7,
+        "intimacy": 0.3
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-the-shawshank-redemption",
+      "title": "The Shawshank Redemption",
+      "creator": "Frank Darabont",
+      "year": 1994,
+      "category": "movies",
+      "description": "A banker sentenced to life in prison builds a quiet life of books, favours, and patience over decades, holding onto hope in a place designed to take it away.",
+      "tags": [
+        "character-driven",
+        "hopeful",
+        "classic-form",
+        "personal"
+      ],
+      "themes": [
+        {
+          "name": "freedom",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "redemption",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.5,
+        "darkness": 0.5,
+        "playfulness": 0.2,
+        "nostalgia": 0.6,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-90s",
+      "setting": [
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-before-sunrise",
+      "title": "Before Sunrise",
+      "creator": "Richard Linklater",
+      "year": 1995,
+      "category": "movies",
+      "description": "Two young travellers meet on a train and spend one night walking through Vienna, talking about love, parents, reincarnation, and the fear that ordinary life will flatten them.",
+      "tags": [
+        "dialogue-heavy",
+        "romantic",
+        "intimate",
+        "lyrical"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.8,
+        "complexity": 0.4,
+        "darkness": 0.1,
+        "playfulness": 0.5,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 0.9
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-princess-mononoke",
+      "title": "Princess Mononoke",
+      "creator": "Hayao Miyazaki",
+      "year": 1997,
+      "category": "movies",
+      "description": "A prince caught between a forest god and an iron town seeks a cure for his curse, in a fierce animated tale where no side is simply good or evil.",
+      "tags": [
+        "epic-scale",
+        "visual-first",
+        "atmospheric",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.5,
+        "complexity": 0.7,
+        "darkness": 0.6,
+        "playfulness": 0.2,
+        "nostalgia": 0.5,
+        "pace": 0.6,
+        "intimacy": 0.4
+      },
+      "era": "era-90s",
+      "setting": [
+        "wilderness"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-in-the-mood-for-love",
+      "title": "In the Mood for Love",
+      "creator": "Wong Kar-wai",
+      "year": 2000,
+      "category": "movies",
+      "description": "Two neighbours in 1960s Hong Kong learn their spouses are having an affair and slowly fall for each other, in corridors, noodle stalls, and rooms full of held back feeling.",
+      "tags": [
+        "slow-burn",
+        "atmospheric",
+        "romantic",
+        "visual-first",
+        "melancholic"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.6,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.1,
+        "nostalgia": 0.8,
+        "pace": 0.1,
+        "intimacy": 0.9
+      },
+      "era": "era-2000s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-spirited-away",
+      "title": "Spirited Away",
+      "creator": "Hayao Miyazaki",
+      "year": 2001,
+      "category": "movies",
+      "description": "A girl wanders into a bathhouse for spirits and must work, remember her name, and stay kind, in a densely imagined world of soot sprites, dragons, and appetite.",
+      "tags": [
+        "visual-first",
+        "handmade",
+        "hopeful",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "coming-of-age",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.8,
+        "complexity": 0.6,
+        "darkness": 0.3,
+        "playfulness": 0.6,
+        "nostalgia": 0.6,
+        "pace": 0.5,
+        "intimacy": 0.6
+      },
+      "era": "era-2000s",
+      "setting": [
+        "otherworld"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "mov-amelie",
+      "title": "Amelie",
+      "creator": "Jean-Pierre Jeunet",
+      "year": 2001,
+      "category": "movies",
+      "description": "A shy Parisian waitress secretly improves the lives of people around her while avoiding her own longing, in saturated colours, small schemes, and a city rendered as a treasure hunt.",
+      "tags": [
+        "humorous",
+        "romantic",
+        "visual-first",
+        "hopeful"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.9,
+        "complexity": 0.4,
+        "darkness": 0.1,
+        "playfulness": 0.9,
+        "nostalgia": 0.7,
+        "pace": 0.5,
+        "intimacy": 0.8
+      },
+      "era": "era-2000s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-eternal-sunshine",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "creator": "Michel Gondry",
+      "year": 2004,
+      "category": "movies",
+      "description": "A couple erase each other from their memories after a breakup, and one man fights the procedure from inside his own dissolving past, in beaches, bookshops, and winter light.",
+      "tags": [
+        "nonlinear",
+        "high-concept",
+        "romantic",
+        "experimental"
+      ],
+      "themes": [
+        {
+          "name": "memory",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.8,
+        "darkness": 0.5,
+        "playfulness": 0.4,
+        "nostalgia": 0.7,
+        "pace": 0.5,
+        "intimacy": 0.9
+      },
+      "era": "era-2000s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-pans-labyrinth",
+      "title": "Pan's Labyrinth",
+      "creator": "Guillermo del Toro",
+      "year": 2006,
+      "category": "movies",
+      "description": "In post civil war Spain, a girl escapes into a faun's dangerous tasks while her stepfather hunts rebels, and the fairy tale and the war darken each other scene by scene.",
+      "tags": [
+        "atmospheric",
+        "historical",
+        "visual-first",
+        "bleak"
+      ],
+      "themes": [
+        {
+          "name": "coming-of-age",
+          "weight": 1.0
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.4,
+        "complexity": 0.6,
+        "darkness": 0.9,
+        "playfulness": 0.1,
+        "nostalgia": 0.4,
+        "pace": 0.5,
+        "intimacy": 0.6
+      },
+      "era": "era-2000s",
+      "setting": [
+        "wilderness",
+        "domestic"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-there-will-be-blood",
+      "title": "There Will Be Blood",
+      "creator": "Paul Thomas Anderson",
+      "year": 2007,
+      "category": "movies",
+      "description": "An oil prospector builds an empire in early California through will, suspicion, and performance, adopting a son and battling a young preacher as success hollows him out.",
+      "tags": [
+        "character-driven",
+        "slow-burn",
+        "bleak",
+        "epic-scale"
+      ],
+      "themes": [
+        {
+          "name": "ambition",
+          "weight": 1.0
+        },
+        {
+          "name": "father-son",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.1,
+        "complexity": 0.6,
+        "darkness": 0.9,
+        "playfulness": 0.0,
+        "nostalgia": 0.2,
+        "pace": 0.3,
+        "intimacy": 0.4
+      },
+      "era": "era-2000s",
+      "setting": [
+        "rural",
+        "wilderness"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-wall-e",
+      "title": "WALL-E",
+      "creator": "Andrew Stanton",
+      "year": 2008,
+      "category": "movies",
+      "description": "A small waste collecting robot left alone on a ruined Earth falls for a visiting probe, in a nearly wordless first act of trash towers, old musicals, and loneliness.",
+      "tags": [
+        "visual-first",
+        "hopeful",
+        "romantic",
+        "minimalist",
+        "solo-journey"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.9,
+        "complexity": 0.4,
+        "darkness": 0.2,
+        "playfulness": 0.6,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.7
+      },
+      "era": "era-2000s",
+      "setting": [
+        "otherworld",
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-the-tree-of-life",
+      "title": "The Tree of Life",
+      "creator": "Terrence Malick",
+      "year": 2011,
+      "category": "movies",
+      "description": "A Texas family in the 1950s, a strict father and a gentle mother, and their sons, set against images of the universe forming, in a prayer like drift of memory.",
+      "tags": [
+        "lyrical",
+        "visual-first",
+        "philosophical",
+        "nonlinear"
+      ],
+      "themes": [
+        {
+          "name": "father-son",
+          "weight": 1.0
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.6,
+        "complexity": 0.8,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.8,
+        "pace": 0.1,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "domestic",
+        "wilderness"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "mov-interstellar",
+      "title": "Interstellar",
+      "creator": "Christopher Nolan",
+      "year": 2014,
+      "category": "movies",
+      "description": "Explorers leave a dust choked Earth to find a new home, while relativity steals years from the children left behind, in a vast story anchored by a father and daughter.",
+      "tags": [
+        "epic-scale",
+        "high-concept",
+        "futuristic",
+        "philosophical"
+      ],
+      "themes": [
+        {
+          "name": "father-son",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.7,
+        "complexity": 0.8,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.6,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "otherworld",
+        "rural"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-whiplash",
+      "title": "Whiplash",
+      "creator": "Damien Chazelle",
+      "year": 2014,
+      "category": "movies",
+      "description": "A young drummer and an abusive conductor push each other toward a breaking point in rehearsal rooms and concert halls, where approval is rare and tempo is everything.",
+      "tags": [
+        "character-driven",
+        "raw",
+        "challenging"
+      ],
+      "themes": [
+        {
+          "name": "ambition",
+          "weight": 1.0
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 1.0,
+        "warmth": 0.1,
+        "complexity": 0.4,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.1,
+        "pace": 0.9,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-mad-max-fury-road",
+      "title": "Mad Max: Fury Road",
+      "creator": "George Miller",
+      "year": 2015,
+      "category": "movies",
+      "description": "A driver and a commander flee a desert tyrant in a rig carrying his wives, in one sustained chase of engines, sand, and practical stunts that rarely pauses to breathe.",
+      "tags": [
+        "visual-first",
+        "epic-scale",
+        "maximalist"
+      ],
+      "themes": [
+        {
+          "name": "survival",
+          "weight": 1.0
+        },
+        {
+          "name": "freedom",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 1.0,
+        "warmth": 0.3,
+        "complexity": 0.3,
+        "darkness": 0.6,
+        "playfulness": 0.2,
+        "nostalgia": 0.3,
+        "pace": 1.0,
+        "intimacy": 0.3
+      },
+      "era": "era-2010s",
+      "setting": [
+        "wilderness"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-moonlight",
+      "title": "Moonlight",
+      "creator": "Barry Jenkins",
+      "year": 2016,
+      "category": "movies",
+      "description": "A boy in Miami grows up across three chapters under a drug dealer mentor, a struggling mother, and one tender beach night, in blue light and long silences.",
+      "tags": [
+        "intimate",
+        "character-driven",
+        "lyrical",
+        "slow-burn"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.2,
+        "intimacy": 0.9
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal",
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-arrival",
+      "title": "Arrival",
+      "creator": "Denis Villeneuve",
+      "year": 2016,
+      "category": "movies",
+      "description": "A linguist is recruited to communicate with visitors whose written language loops through time, and learning it changes how she experiences her own life, loss, and choices.",
+      "tags": [
+        "slow-burn",
+        "high-concept",
+        "philosophical",
+        "atmospheric"
+      ],
+      "themes": [
+        {
+          "name": "time",
+          "weight": 1.0
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.8,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "rural",
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-get-out",
+      "title": "Get Out",
+      "creator": "Jordan Peele",
+      "year": 2017,
+      "category": "movies",
+      "description": "A photographer visits his girlfriend's wealthy parents for a weekend that curdles from awkward politeness into horror, in a sharp thriller about race, liberal manners, and control.",
+      "tags": [
+        "plot-twist",
+        "political",
+        "challenging",
+        "atmospheric"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.2,
+        "complexity": 0.6,
+        "darkness": 0.8,
+        "playfulness": 0.3,
+        "nostalgia": 0.2,
+        "pace": 0.6,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "domestic",
+        "rural"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "creator": "Denis Villeneuve",
+      "year": 2017,
+      "category": "movies",
+      "description": "A replicant officer unearths a secret that could break the order of his world and follows it through orange dust, rain, and archives toward the man who vanished decades earlier.",
+      "tags": [
+        "slow-burn",
+        "futuristic",
+        "atmospheric",
+        "visual-first"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "father-son",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.3,
+        "complexity": 0.8,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.6,
+        "pace": 0.2,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-paddington-2",
+      "title": "Paddington 2",
+      "creator": "Paul King",
+      "year": 2017,
+      "category": "movies",
+      "description": "A polite bear takes odd jobs to buy a pop up book for his aunt and is framed for theft, in a bright, kind London of prison gardens and marmalade.",
+      "tags": [
+        "comfort",
+        "humorous",
+        "hopeful",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "family-bonds",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 1.0,
+        "complexity": 0.3,
+        "darkness": 0.1,
+        "playfulness": 0.9,
+        "nostalgia": 0.6,
+        "pace": 0.5,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-portrait-of-a-lady-on-fire",
+      "title": "Portrait of a Lady on Fire",
+      "creator": "Celine Sciamma",
+      "year": 2019,
+      "category": "movies",
+      "description": "A painter is hired to paint a bride in secret on a Brittany island, and looking becomes a language between them, in candlelight, cliff walks, and held glances.",
+      "tags": [
+        "slow-burn",
+        "romantic",
+        "visual-first",
+        "intimate"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "freedom",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.6,
+        "complexity": 0.5,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.7,
+        "pace": 0.1,
+        "intimacy": 1.0
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "mov-parasite",
+      "title": "Parasite",
+      "creator": "Bong Joon-ho",
+      "year": 2019,
+      "category": "movies",
+      "description": "A poor family schemes its way into service for a wealthy household, room by room, until a secret in the house turns the class comedy into something far darker.",
+      "tags": [
+        "plot-twist",
+        "political",
+        "ensemble",
+        "character-driven"
+      ],
+      "themes": [
+        {
+          "name": "power",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.4,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.5,
+        "nostalgia": 0.2,
+        "pace": 0.6,
+        "intimacy": 0.5
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "mov-everything-everywhere",
+      "title": "Everything Everywhere All at Once",
+      "creator": "Daniel Kwan and Daniel Scheinert",
+      "year": 2022,
+      "category": "movies",
+      "description": "A laundromat owner facing an audit is pulled into saving the multiverse through versions of herself, in a maximal story that lands on kindness between a mother and daughter.",
+      "tags": [
+        "maximalist",
+        "experimental",
+        "humorous",
+        "high-concept"
+      ],
+      "themes": [
+        {
+          "name": "mother-daughter",
+          "weight": 1.0
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.9,
+        "warmth": 0.8,
+        "complexity": 0.8,
+        "darkness": 0.4,
+        "playfulness": 0.9,
+        "nostalgia": 0.4,
+        "pace": 0.9,
+        "intimacy": 0.7
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-aftersun",
+      "title": "Aftersun",
+      "creator": "Charlotte Wells",
+      "year": 2022,
+      "category": "movies",
+      "description": "A woman remembers a package holiday in Turkey with her young father twenty years earlier, in camcorder fragments, pool light, and the ache of what she could not see then.",
+      "tags": [
+        "intimate",
+        "lyrical",
+        "melancholic",
+        "minimalist"
+      ],
+      "themes": [
+        {
+          "name": "father-son",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.8,
+        "pace": 0.1,
+        "intimacy": 0.9
+      },
+      "era": "era-2020s",
+      "setting": [
+        "coastal"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "mov-past-lives",
+      "title": "Past Lives",
+      "creator": "Celine Song",
+      "year": 2023,
+      "category": "movies",
+      "description": "Childhood sweethearts from Seoul meet again in New York after twenty four years, in long walks and bar conversations about fate, migration, and the lives they chose instead.",
+      "tags": [
+        "slow-burn",
+        "romantic",
+        "dialogue-heavy",
+        "intimate"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.2,
+        "nostalgia": 0.8,
+        "pace": 0.2,
+        "intimacy": 0.9
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "mov-the-banshees-of-inisherin",
+      "title": "The Banshees of Inisherin",
+      "creator": "Martin McDonagh",
+      "year": 2022,
+      "category": "movies",
+      "description": "On a small Irish island, one man simply stops talking to his lifelong friend, and the snub escalates through stubbornness, music, and loneliness into something nobody can undo.",
+      "tags": [
+        "character-driven",
+        "humorous",
+        "melancholic",
+        "atmospheric"
+      ],
+      "themes": [
+        {
+          "name": "friendship",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.5,
+        "complexity": 0.5,
+        "darkness": 0.7,
+        "playfulness": 0.6,
+        "nostalgia": 0.5,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-2020s",
+      "setting": [
+        "coastal",
+        "rural"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "mov-poor-things",
+      "title": "Poor Things",
+      "creator": "Yorgos Lanthimos",
+      "year": 2023,
+      "category": "movies",
+      "description": "A young woman brought back to life by an unorthodox scientist tours a heightened Europe hungry for experience, in fisheye lenses, painted skies, and frank curiosity about the world.",
+      "tags": [
+        "experimental",
+        "maximalist",
+        "humorous",
+        "visual-first"
+      ],
+      "themes": [
+        {
+          "name": "coming-of-age",
+          "weight": 1.0
+        },
+        {
+          "name": "freedom",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.5,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.9,
+        "nostalgia": 0.3,
+        "pace": 0.6,
+        "intimacy": 0.6
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "mov-dune-part-two",
+      "title": "Dune: Part Two",
+      "creator": "Denis Villeneuve",
+      "year": 2024,
+      "category": "movies",
+      "description": "Paul Atreides joins the Fremen in the deep desert and learns their ways as war and prophecy close around him, in vast sand, drums, and the machinery of revenge.",
+      "tags": [
+        "epic-scale",
+        "visual-first",
+        "atmospheric",
+        "futuristic"
+      ],
+      "themes": [
+        {
+          "name": "power",
+          "weight": 1.0
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.9,
+        "warmth": 0.3,
+        "complexity": 0.7,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.3,
+        "pace": 0.6,
+        "intimacy": 0.3
+      },
+      "era": "era-2020s",
+      "setting": [
+        "wilderness",
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "mov-oppenheimer",
+      "title": "Oppenheimer",
+      "creator": "Christopher Nolan",
+      "year": 2023,
+      "category": "movies",
+      "description": "The life of the physicist who led the Manhattan Project, from Cambridge lectures to Los Alamos to a security hearing, told in hearings, memories, and the shadow of the bomb.",
+      "tags": [
+        "historical",
+        "dialogue-heavy",
+        "character-driven",
+        "nonlinear"
+      ],
+      "themes": [
+        {
+          "name": "ambition",
+          "weight": 1.0
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.2,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.7,
+        "intimacy": 0.3
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-kind-of-blue",
+      "title": "Kind of Blue",
+      "creator": "Miles Davis",
+      "year": 1959,
+      "category": "albums",
+      "description": "Five musicians walk into a studio with sketches instead of scores and record modal jazz in long, unhurried takes, leaving space between notes that later players would study for decades.",
+      "tags": [
+        "minimalist",
+        "atmospheric",
+        "classic-form",
+        "lyrical"
+      ],
+      "themes": [
+        {
+          "name": "creativity",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.5,
+        "complexity": 0.6,
+        "darkness": 0.3,
+        "playfulness": 0.3,
+        "nostalgia": 0.7,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-pre70",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "alb-abbey-road",
+      "title": "Abbey Road",
+      "creator": "The Beatles",
+      "year": 1969,
+      "category": "albums",
+      "description": "A final burst of studio craft from a band coming apart, moving from rockers to a long closing medley where fragments resolve into something generous and deliberately valedictory.",
+      "tags": [
+        "polished",
+        "classic-form",
+        "ensemble",
+        "hopeful"
+      ],
+      "themes": [
+        {
+          "name": "creativity",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.6,
+        "darkness": 0.2,
+        "playfulness": 0.7,
+        "nostalgia": 0.9,
+        "pace": 0.5,
+        "intimacy": 0.6
+      },
+      "era": "era-pre70",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "alb-blue",
+      "title": "Blue",
+      "creator": "Joni Mitchell",
+      "year": 1971,
+      "category": "albums",
+      "description": "Songs written after a breakup and a long trip through Europe, sung close to the microphone over piano and dulcimer, with no protective distance between the singer and the listener.",
+      "tags": [
+        "lyrical",
+        "intimate",
+        "personal",
+        "raw"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.6,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.7,
+        "pace": 0.2,
+        "intimacy": 1.0
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "coastal",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-whats-going-on",
+      "title": "What's Going On",
+      "creator": "Marvin Gaye",
+      "year": 1971,
+      "category": "albums",
+      "description": "A soul record arranged as one continuous meditation on war, ecology, faith, and a brother home from Vietnam, sung in layered voices that sound like a community thinking aloud.",
+      "tags": [
+        "lyrical",
+        "political",
+        "polished",
+        "ensemble"
+      ],
+      "themes": [
+        {
+          "name": "faith",
+          "weight": 1.0
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.8,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.2,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-dark-side-of-the-moon",
+      "title": "The Dark Side of the Moon",
+      "creator": "Pink Floyd",
+      "year": 1973,
+      "category": "albums",
+      "description": "A song cycle about pressure, money, madness, and time, built from cash registers, heartbeat tape loops, and long synth passages, sequenced to be heard as a single sitting.",
+      "tags": [
+        "high-concept",
+        "atmospheric",
+        "experimental",
+        "polished"
+      ],
+      "themes": [
+        {
+          "name": "time",
+          "weight": 1.0
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.3,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.8,
+        "pace": 0.3,
+        "intimacy": 0.3
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "otherworld"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "alb-rumours",
+      "title": "Rumours",
+      "creator": "Fleetwood Mac",
+      "year": 1977,
+      "category": "albums",
+      "description": "Band members breaking up with each other harmonise on songs about exactly that, in immaculate California arrangements where every chorus sounds easy and nothing about the sessions was.",
+      "tags": [
+        "polished",
+        "ensemble",
+        "romantic",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.4,
+        "darkness": 0.3,
+        "playfulness": 0.5,
+        "nostalgia": 0.9,
+        "pace": 0.5,
+        "intimacy": 0.7
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "alb-unknown-pleasures",
+      "title": "Unknown Pleasures",
+      "creator": "Joy Division",
+      "year": 1979,
+      "category": "albums",
+      "description": "Bass led post punk from Manchester recorded with cavernous space around every instrument, sung in a flat baritone about distance, disorder, and a city after dark.",
+      "tags": [
+        "raw",
+        "atmospheric",
+        "minimalist",
+        "bleak"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.1,
+        "complexity": 0.5,
+        "darkness": 0.9,
+        "playfulness": 0.0,
+        "nostalgia": 0.6,
+        "pace": 0.5,
+        "intimacy": 0.6
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-remain-in-light",
+      "title": "Remain in Light",
+      "creator": "Talking Heads",
+      "year": 1980,
+      "category": "albums",
+      "description": "Interlocking African inspired rhythms loop under anxious, funny sermons about houses, government, and identity, recorded as a band thinking in grooves rather than verses and choruses.",
+      "tags": [
+        "experimental",
+        "ensemble",
+        "maximalist",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.5,
+        "complexity": 0.8,
+        "darkness": 0.3,
+        "playfulness": 0.7,
+        "nostalgia": 0.5,
+        "pace": 0.7,
+        "intimacy": 0.3
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-purple-rain",
+      "title": "Purple Rain",
+      "creator": "Prince and The Revolution",
+      "year": 1984,
+      "category": "albums",
+      "description": "A Minneapolis frontman turns a film soundtrack into a stadium sized confession, moving from funk workouts to a closing title track that builds like a revival meeting.",
+      "tags": [
+        "maximalist",
+        "romantic",
+        "ensemble",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "father-son",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.6,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.7,
+        "nostalgia": 0.8,
+        "pace": 0.7,
+        "intimacy": 0.6
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-nevermind",
+      "title": "Nevermind",
+      "creator": "Nirvana",
+      "year": 1991,
+      "category": "albums",
+      "description": "Quiet verses and explosive choruses carry songs about apathy, fame, and disgust with polish underneath the noise, the sound of a regional scene becoming a generation's shorthand overnight.",
+      "tags": [
+        "raw",
+        "bleak",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        },
+        {
+          "name": "freedom",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.9,
+        "warmth": 0.3,
+        "complexity": 0.3,
+        "darkness": 0.7,
+        "playfulness": 0.4,
+        "nostalgia": 0.8,
+        "pace": 0.8,
+        "intimacy": 0.5
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "alb-illmatic",
+      "title": "Illmatic",
+      "creator": "Nas",
+      "year": 1994,
+      "category": "albums",
+      "description": "Ten tracks of dense, jazz sampled storytelling from a nineteen year old in Queensbridge, mapping his block, his friends, and his ambitions with a poet's eye for detail.",
+      "tags": [
+        "lyrical",
+        "raw",
+        "historical"
+      ],
+      "themes": [
+        {
+          "name": "city-life",
+          "weight": 1.0
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.5,
+        "complexity": 0.7,
+        "darkness": 0.6,
+        "playfulness": 0.3,
+        "nostalgia": 0.8,
+        "pace": 0.6,
+        "intimacy": 0.7
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-ok-computer",
+      "title": "OK Computer",
+      "creator": "Radiohead",
+      "year": 1997,
+      "category": "albums",
+      "description": "Guitars and electronics circle songs about transport, work, and quiet panic at the end of the century, recorded in a mansion and mixed to sound permanently unsettled.",
+      "tags": [
+        "atmospheric",
+        "futuristic",
+        "challenging",
+        "experimental"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.2,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.5
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-miseducation-of-lauryn-hill",
+      "title": "The Miseducation of Lauryn Hill",
+      "creator": "Lauryn Hill",
+      "year": 1998,
+      "category": "albums",
+      "description": "Rap, soul, and classroom interludes braid together lessons about love, motherhood, faith, and the music business, sung and rapped with a teacher's patience and a diarist's candour.",
+      "tags": [
+        "lyrical",
+        "personal",
+        "ensemble",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "mother-daughter",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.9,
+        "complexity": 0.6,
+        "darkness": 0.3,
+        "playfulness": 0.4,
+        "nostalgia": 0.8,
+        "pace": 0.5,
+        "intimacy": 0.8
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-kid-a",
+      "title": "Kid A",
+      "creator": "Radiohead",
+      "year": 2000,
+      "category": "albums",
+      "description": "A band dismantles its own guitar rock language into loops, brass, and treated voice, making songs that feel like transmissions from a cold, newly networked world.",
+      "tags": [
+        "experimental",
+        "atmospheric",
+        "minimalist",
+        "futuristic",
+        "cerebral"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.2,
+        "complexity": 0.8,
+        "darkness": 0.6,
+        "playfulness": 0.2,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.5
+      },
+      "era": "era-2000s",
+      "setting": [
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-is-this-it",
+      "title": "Is This It",
+      "creator": "The Strokes",
+      "year": 2001,
+      "category": "albums",
+      "description": "Eleven lean songs recorded to sound like a great bar band in a small room, all clipped guitars, late nights, and shrugging romance in downtown New York.",
+      "tags": [
+        "raw",
+        "classic-form",
+        "nostalgic"
+      ],
+      "themes": [
+        {
+          "name": "city-life",
+          "weight": 1.0
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.5,
+        "complexity": 0.3,
+        "darkness": 0.3,
+        "playfulness": 0.6,
+        "nostalgia": 0.7,
+        "pace": 0.7,
+        "intimacy": 0.6
+      },
+      "era": "era-2000s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-funeral",
+      "title": "Funeral",
+      "creator": "Arcade Fire",
+      "year": 2004,
+      "category": "albums",
+      "description": "Neighbours, family deaths, and childhood streets feed anthems built on accordions, strings, and shouted choruses, a debut that treats suburban memory as material for a small orchestra.",
+      "tags": [
+        "ensemble",
+        "maximalist",
+        "hopeful",
+        "melancholic"
+      ],
+      "themes": [
+        {
+          "name": "grief-and-loss",
+          "weight": 1.0
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.4,
+        "nostalgia": 0.6,
+        "pace": 0.6,
+        "intimacy": 0.6
+      },
+      "era": "era-2000s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-for-emma-forever-ago",
+      "title": "For Emma, Forever Ago",
+      "creator": "Bon Iver",
+      "year": 2007,
+      "category": "albums",
+      "description": "Songs recorded alone in a Wisconsin hunting cabin during one winter, layered falsetto over fingerpicked guitar, sounding like someone reasoning with himself until the weather changes.",
+      "tags": [
+        "intimate",
+        "minimalist",
+        "lyrical",
+        "handmade",
+        "solo-journey"
+      ],
+      "themes": [
+        {
+          "name": "grief-and-loss",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.6,
+        "complexity": 0.4,
+        "darkness": 0.6,
+        "playfulness": 0.0,
+        "nostalgia": 0.6,
+        "pace": 0.1,
+        "intimacy": 1.0
+      },
+      "era": "era-2000s",
+      "setting": [
+        "wilderness",
+        "domestic"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-fleet-foxes",
+      "title": "Fleet Foxes",
+      "creator": "Fleet Foxes",
+      "year": 2008,
+      "category": "albums",
+      "description": "Close harmonies and fingerpicked guitars sing about orchards, brothers, mountains, and seasons, in arrangements that borrow from old folk records without dressing up as a costume.",
+      "tags": [
+        "lyrical",
+        "ensemble",
+        "handmade",
+        "nostalgic"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.8,
+        "complexity": 0.5,
+        "darkness": 0.2,
+        "playfulness": 0.3,
+        "nostalgia": 0.8,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-2000s",
+      "setting": [
+        "wilderness",
+        "rural"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "alb-to-pimp-a-butterfly",
+      "title": "To Pimp a Butterfly",
+      "creator": "Kendrick Lamar",
+      "year": 2015,
+      "category": "albums",
+      "description": "Jazz, funk, and spoken word carry a long reckoning with fame, survivor's guilt, and Black American life, structured around a poem that only completes itself in the final track.",
+      "tags": [
+        "lyrical",
+        "political",
+        "maximalist",
+        "challenging"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.5,
+        "complexity": 0.9,
+        "darkness": 0.6,
+        "playfulness": 0.5,
+        "nostalgia": 0.6,
+        "pace": 0.7,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-carrie-and-lowell",
+      "title": "Carrie and Lowell",
+      "creator": "Sufjan Stevens",
+      "year": 2015,
+      "category": "albums",
+      "description": "Quiet songs about the singer's mother, her absence, and a stepfather's care, written after her death and sung almost in a whisper over banjo, piano, and room noise.",
+      "tags": [
+        "intimate",
+        "lyrical",
+        "minimalist",
+        "personal"
+      ],
+      "themes": [
+        {
+          "name": "mother-daughter",
+          "weight": 1.0
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.6,
+        "complexity": 0.5,
+        "darkness": 0.7,
+        "playfulness": 0.0,
+        "nostalgia": 0.8,
+        "pace": 0.1,
+        "intimacy": 1.0
+      },
+      "era": "era-2010s",
+      "setting": [
+        "domestic",
+        "coastal"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "alb-lemonade",
+      "title": "Lemonade",
+      "creator": "Beyonce",
+      "year": 2016,
+      "category": "albums",
+      "description": "A visual album moving through suspicion, anger, and reconciliation in a marriage, drawing on country, rock, bounce, and Southern family history, sequenced as chapters of one argument.",
+      "tags": [
+        "maximalist",
+        "personal",
+        "polished",
+        "ensemble"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.7,
+        "complexity": 0.7,
+        "darkness": 0.5,
+        "playfulness": 0.5,
+        "nostalgia": 0.6,
+        "pace": 0.6,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-blonde",
+      "title": "Blonde",
+      "creator": "Frank Ocean",
+      "year": 2016,
+      "category": "albums",
+      "description": "Pitch shifted voices, sparse guitars, and swimming pool memories drift through songs about first love, cars, and summers that ended, mixed to feel like remembering rather than reporting.",
+      "tags": [
+        "intimate",
+        "experimental",
+        "lyrical",
+        "nonlinear",
+        "slow-burn"
+      ],
+      "themes": [
+        {
+          "name": "memory",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.6,
+        "complexity": 0.8,
+        "darkness": 0.5,
+        "playfulness": 0.3,
+        "nostalgia": 0.8,
+        "pace": 0.2,
+        "intimacy": 0.9
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal",
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-igor",
+      "title": "IGOR",
+      "creator": "Tyler, the Creator",
+      "year": 2019,
+      "category": "albums",
+      "description": "A love triangle told in buzzing synths and pitched up soul samples, every track in character, moving from infatuation to bargaining to a surprisingly tender acceptance.",
+      "tags": [
+        "experimental",
+        "maximalist",
+        "sensory",
+        "romantic"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "redemption",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.5,
+        "complexity": 0.6,
+        "darkness": 0.4,
+        "playfulness": 0.7,
+        "nostalgia": 0.4,
+        "pace": 0.7,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "alb-norman-rockwell",
+      "title": "Norman F*****g Rockwell!",
+      "creator": "Lana Del Rey",
+      "year": 2019,
+      "category": "albums",
+      "description": "Long, piano led songs about California, fading men, and a culture amusing itself through decline, sung in a low, unhurried register that lets lines land like diary entries.",
+      "tags": [
+        "lyrical",
+        "nostalgic",
+        "atmospheric",
+        "polished"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.5,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.9,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "alb-punisher",
+      "title": "Punisher",
+      "creator": "Phoebe Bridgers",
+      "year": 2020,
+      "category": "albums",
+      "description": "Soft voiced songs about insomnia, fandom, family, and dread, where jokes and horror share the same lines and quiet verses open into loud, layered endings.",
+      "tags": [
+        "intimate",
+        "lyrical",
+        "melancholic",
+        "personal"
+      ],
+      "themes": [
+        {
+          "name": "grief-and-loss",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.6,
+        "complexity": 0.5,
+        "darkness": 0.6,
+        "playfulness": 0.3,
+        "nostalgia": 0.6,
+        "pace": 0.3,
+        "intimacy": 0.9
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "alb-folklore",
+      "title": "Folklore",
+      "creator": "Taylor Swift",
+      "year": 2020,
+      "category": "albums",
+      "description": "Songs written in isolation imagine other people's lives, a teenage love triangle, a reclusive heiress, a grandfather at war, in muted piano and strings far from stadium scale.",
+      "tags": [
+        "lyrical",
+        "nostalgic",
+        "intimate",
+        "character-driven"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.3,
+        "playfulness": 0.2,
+        "nostalgia": 0.9,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-2020s",
+      "setting": [
+        "wilderness",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-renaissance",
+      "title": "Renaissance",
+      "creator": "Beyonce",
+      "year": 2022,
+      "category": "albums",
+      "description": "A continuous dance record built from house, disco, and ballroom history, sequenced for a club that never pauses, dedicated to the uncle who introduced her to that world.",
+      "tags": [
+        "maximalist",
+        "sensory",
+        "ensemble",
+        "communal"
+      ],
+      "themes": [
+        {
+          "name": "freedom",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.1,
+        "playfulness": 0.9,
+        "nostalgia": 0.5,
+        "pace": 0.9,
+        "intimacy": 0.2
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "alb-an-overview-on-phenomenal-nature",
+      "title": "An Overview on Phenomenal Nature",
+      "creator": "Cassandra Jenkins",
+      "year": 2021,
+      "category": "albums",
+      "description": "A saxophone drifts through spoken, sung scenes of New York friendships, a security guard's wisdom, and mourning a bandmate, recorded loosely and sequenced like a walk with detours.",
+      "tags": [
+        "lyrical",
+        "atmospheric",
+        "intimate",
+        "personal"
+      ],
+      "themes": [
+        {
+          "name": "grief-and-loss",
+          "weight": 1.0
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.5,
+        "playfulness": 0.2,
+        "nostalgia": 0.5,
+        "pace": 0.2,
+        "intimacy": 0.9
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "wilderness"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "alb-javelin",
+      "title": "Javelin",
+      "creator": "Sufjan Stevens",
+      "year": 2023,
+      "category": "albums",
+      "description": "Mostly solo songs dedicated to a late partner, built from home recordings, choir like overdubs, and small electronic touches, returning to the hushed register of his earliest work.",
+      "tags": [
+        "intimate",
+        "lyrical",
+        "handmade",
+        "melancholic"
+      ],
+      "themes": [
+        {
+          "name": "grief-and-loss",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.7,
+        "pace": 0.2,
+        "intimacy": 1.0
+      },
+      "era": "era-2020s",
+      "setting": [
+        "domestic"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "alb-the-record",
+      "title": "The Record",
+      "creator": "Boygenius",
+      "year": 2023,
+      "category": "albums",
+      "description": "Three singer songwriters trade lead vocals and harmonise about friendship, heroes, and each other, moving between hushed acoustic songs and full band choruses that sound like relief.",
+      "tags": [
+        "ensemble",
+        "lyrical",
+        "raw",
+        "hopeful"
+      ],
+      "themes": [
+        {
+          "name": "friendship",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.5,
+        "nostalgia": 0.6,
+        "pace": 0.5,
+        "intimacy": 0.8
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "alb-did-you-know-tunnels",
+      "title": "Did You Know That There's a Tunnel Under Ocean Blvd",
+      "creator": "Lana Del Rey",
+      "year": 2023,
+      "category": "albums",
+      "description": "A long, wandering record about sisters, parents, preachers, and being remembered, mixing piano ballads, interludes, and family recordings into something closer to a memoir than a pop album.",
+      "tags": [
+        "lyrical",
+        "personal",
+        "nonlinear",
+        "intimate"
+      ],
+      "themes": [
+        {
+          "name": "family-bonds",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.6,
+        "complexity": 0.6,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.8,
+        "pace": 0.1,
+        "intimacy": 1.0
+      },
+      "era": "era-2020s",
+      "setting": [
+        "coastal",
+        "domestic"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "alb-guts",
+      "title": "GUTS",
+      "creator": "Olivia Rodrigo",
+      "year": 2023,
+      "category": "albums",
+      "description": "Pop punk choruses and piano ballads alternate through songs about bad dates, social anxiety, and growing out of teenage certainty, delivered with theatre kid precision and genuine spite.",
+      "tags": [
+        "raw",
+        "humorous",
+        "personal",
+        "maximalist"
+      ],
+      "themes": [
+        {
+          "name": "coming-of-age",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.5,
+        "complexity": 0.4,
+        "darkness": 0.4,
+        "playfulness": 0.8,
+        "nostalgia": 0.5,
+        "pace": 0.7,
+        "intimacy": 0.7
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-the-great-gatsby",
+      "title": "The Great Gatsby",
+      "creator": "F. Scott Fitzgerald",
+      "year": 1925,
+      "category": "books",
+      "description": "A mysterious millionaire throws parties across the bay from the woman he lost, and a neighbour watches wealth perform itself in Jazz Age houses, cars, and careless cruelty.",
+      "tags": [
+        "lyrical",
+        "atmospheric",
+        "nostalgic",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "ambition",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.4,
+        "complexity": 0.5,
+        "darkness": 0.5,
+        "playfulness": 0.3,
+        "nostalgia": 0.8,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-pre70",
+      "setting": [
+        "coastal",
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "bok-brave-new-world",
+      "title": "Brave New World",
+      "creator": "Aldous Huxley",
+      "year": 1932,
+      "category": "books",
+      "description": "A future London keeps order through pleasure, conditioning, and consumption, until a man raised outside it arrives and argues, disastrously, for poetry, pain, and the right to be unhappy.",
+      "tags": [
+        "high-concept",
+        "futuristic",
+        "philosophical",
+        "political"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "freedom",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.1,
+        "complexity": 0.7,
+        "darkness": 0.6,
+        "playfulness": 0.2,
+        "nostalgia": 0.3,
+        "pace": 0.5,
+        "intimacy": 0.3
+      },
+      "era": "era-pre70",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-their-eyes-were-watching-god",
+      "title": "Their Eyes Were Watching God",
+      "creator": "Zora Neale Hurston",
+      "year": 1937,
+      "category": "books",
+      "description": "Janie Crawford tells a friend about three marriages, a flood, work camps, and porch talk in Florida, in a voice that moves between dialect and poetry as she finds her own.",
+      "tags": [
+        "lyrical",
+        "character-driven",
+        "personal"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "freedom",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.3,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.8
+      },
+      "era": "era-pre70",
+      "setting": [
+        "rural",
+        "coastal"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "bok-the-grapes-of-wrath",
+      "title": "The Grapes of Wrath",
+      "creator": "John Steinbeck",
+      "year": 1939,
+      "category": "books",
+      "description": "An Oklahoma family loses its farm in the Dust Bowl and drives west to California, in alternating chapters of road narrative and wide, biblical description of a country in collapse.",
+      "tags": [
+        "historical",
+        "epic-scale",
+        "political",
+        "raw"
+      ],
+      "themes": [
+        {
+          "name": "family-bonds",
+          "weight": 1.0
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.6,
+        "complexity": 0.6,
+        "darkness": 0.7,
+        "playfulness": 0.0,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-pre70",
+      "setting": [
+        "rural",
+        "wilderness"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-a-wizard-of-earthsea",
+      "title": "A Wizard of Earthsea",
+      "creator": "Ursula K. Le Guin",
+      "year": 1968,
+      "category": "books",
+      "description": "A proud young wizard unleashes a shadow through careless magic and must sail an archipelago to face it, in spare prose where naming things correctly is a form of power.",
+      "tags": [
+        "atmospheric",
+        "philosophical",
+        "solo-journey",
+        "lyrical"
+      ],
+      "themes": [
+        {
+          "name": "coming-of-age",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.5,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.4,
+        "intimacy": 0.7
+      },
+      "era": "era-pre70",
+      "setting": [
+        "coastal",
+        "otherworld"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "bok-one-hundred-years-of-solitude",
+      "title": "One Hundred Years of Solitude",
+      "creator": "Gabriel Garcia Marquez",
+      "year": 1967,
+      "category": "books",
+      "description": "Six generations of the Buendia family repeat names, loves, and mistakes in the town of Macondo, where insomnia plagues, ghosts, and banana company massacres share the same matter of fact tone.",
+      "tags": [
+        "maximalist",
+        "nonlinear",
+        "ensemble",
+        "historical"
+      ],
+      "themes": [
+        {
+          "name": "family-bonds",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.6,
+        "complexity": 0.9,
+        "darkness": 0.6,
+        "playfulness": 0.5,
+        "nostalgia": 0.8,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-pre70",
+      "setting": [
+        "rural",
+        "domestic"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "bok-dune",
+      "title": "Dune",
+      "creator": "Frank Herbert",
+      "year": 1965,
+      "category": "books",
+      "description": "A ducal heir exiled to a desert planet learns its ecology, politics, and religion from inside, in a vast novel where water, spice, and prophecy are all forms of leverage.",
+      "tags": [
+        "epic-scale",
+        "high-concept",
+        "political",
+        "philosophical"
+      ],
+      "themes": [
+        {
+          "name": "power",
+          "weight": 1.0
+        },
+        {
+          "name": "father-son",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.3,
+        "complexity": 0.9,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.5,
+        "intimacy": 0.2
+      },
+      "era": "era-pre70",
+      "setting": [
+        "wilderness",
+        "otherworld"
+      ],
+      "popularity": 1.0
+    },
+    {
+      "id": "bok-the-left-hand-of-darkness",
+      "title": "The Left Hand of Darkness",
+      "creator": "Ursula K. Le Guin",
+      "year": 1969,
+      "category": "books",
+      "description": "An envoy crosses a frozen planet whose people have no fixed gender, and survives an ice journey with the minister he misjudged, in a novel built from reports and myths.",
+      "tags": [
+        "philosophical",
+        "futuristic",
+        "challenging",
+        "atmospheric"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.4,
+        "complexity": 0.8,
+        "darkness": 0.6,
+        "playfulness": 0.1,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-pre70",
+      "setting": [
+        "wilderness",
+        "otherworld"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "bok-kindred",
+      "title": "Kindred",
+      "creator": "Octavia E. Butler",
+      "year": 1979,
+      "category": "books",
+      "description": "A Black writer in 1970s California is pulled repeatedly to a slaveholding Maryland plantation to save the boy who will become her ancestor, and each visit costs her more.",
+      "tags": [
+        "high-concept",
+        "historical",
+        "challenging",
+        "character-driven"
+      ],
+      "themes": [
+        {
+          "name": "time",
+          "weight": 1.0
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.4,
+        "complexity": 0.6,
+        "darkness": 0.8,
+        "playfulness": 0.0,
+        "nostalgia": 0.5,
+        "pace": 0.6,
+        "intimacy": 0.7
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "rural",
+        "domestic"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-midnights-children",
+      "title": "Midnight's Children",
+      "creator": "Salman Rushdie",
+      "year": 1981,
+      "category": "books",
+      "description": "A boy born at the minute of India's independence finds his life braided with the new nation's, in a pickle factory narration of swapped babies, perforated sheets, and crowded history.",
+      "tags": [
+        "maximalist",
+        "nonlinear",
+        "historical",
+        "ensemble"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.6,
+        "complexity": 0.9,
+        "darkness": 0.5,
+        "playfulness": 0.6,
+        "nostalgia": 0.7,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "bok-neuromancer",
+      "title": "Neuromancer",
+      "creator": "William Gibson",
+      "year": 1984,
+      "category": "books",
+      "description": "A washed up console cowboy is hired for one last run against an artificial intelligence, in dense, brand littered prose that sketched cyberspace before most readers had touched a network.",
+      "tags": [
+        "futuristic",
+        "atmospheric",
+        "challenging",
+        "raw"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "power",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.1,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.5,
+        "pace": 0.7,
+        "intimacy": 0.4
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban",
+        "otherworld"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "bok-beloved",
+      "title": "Beloved",
+      "creator": "Toni Morrison",
+      "year": 1987,
+      "category": "books",
+      "description": "A formerly enslaved woman in Ohio is visited by the daughter she lost, and the house fills with a past the community has tried to outwork, outcook, and outlast.",
+      "tags": [
+        "lyrical",
+        "nonlinear",
+        "historical",
+        "challenging"
+      ],
+      "themes": [
+        {
+          "name": "mother-daughter",
+          "weight": 1.0
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.6,
+        "complexity": 0.8,
+        "darkness": 0.9,
+        "playfulness": 0.0,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 0.9
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "domestic",
+        "rural"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "bok-the-remains-of-the-day",
+      "title": "The Remains of the Day",
+      "creator": "Kazuo Ishiguro",
+      "year": 1989,
+      "category": "books",
+      "description": "An English butler motoring through the countryside recalls decades of service, a housekeeper he might have loved, and a master he should have questioned, in perfectly controlled understatement.",
+      "tags": [
+        "character-driven",
+        "intimate",
+        "melancholic",
+        "minimalist",
+        "slow-burn"
+      ],
+      "themes": [
+        {
+          "name": "memory",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.5,
+        "complexity": 0.5,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.8,
+        "pace": 0.2,
+        "intimacy": 0.9
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "rural",
+        "domestic"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-americanah",
+      "title": "Americanah",
+      "creator": "Chimamanda Ngozi Adichie",
+      "year": 2013,
+      "category": "books",
+      "description": "Two Nigerian lovers are separated by visas and continents, and the woman who leaves builds a blog about race in America while the man who stayed builds a different life.",
+      "tags": [
+        "character-driven",
+        "romantic",
+        "political",
+        "personal"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.3,
+        "playfulness": 0.4,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-the-goldfinch",
+      "title": "The Goldfinch",
+      "creator": "Donna Tartt",
+      "year": 2013,
+      "category": "books",
+      "description": "A boy survives a museum bombing that kills his mother and keeps a small Dutch painting through years of antiques shops, desert suburbs, and criminal drift across two continents.",
+      "tags": [
+        "character-driven",
+        "melancholic",
+        "epic-scale",
+        "lyrical"
+      ],
+      "themes": [
+        {
+          "name": "grief-and-loss",
+          "weight": 1.0
+        },
+        {
+          "name": "mother-daughter",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.5,
+        "complexity": 0.8,
+        "darkness": 0.7,
+        "playfulness": 0.2,
+        "nostalgia": 0.7,
+        "pace": 0.4,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "bok-a-little-life",
+      "title": "A Little Life",
+      "creator": "Hanya Yanagihara",
+      "year": 2015,
+      "category": "books",
+      "description": "Four college friends build adult lives in New York over three decades, and the novel circles one man's hidden trauma with an intensity readers either surrender to or resist.",
+      "tags": [
+        "character-driven",
+        "intimate",
+        "bleak",
+        "ensemble"
+      ],
+      "themes": [
+        {
+          "name": "friendship",
+          "weight": 1.0
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.6,
+        "complexity": 0.7,
+        "darkness": 1.0,
+        "playfulness": 0.0,
+        "nostalgia": 0.5,
+        "pace": 0.3,
+        "intimacy": 0.9
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-normal-people",
+      "title": "Normal People",
+      "creator": "Sally Rooney",
+      "year": 2018,
+      "category": "books",
+      "description": "Two Irish teenagers, one popular and anxious, one intense and private, keep meeting and misreading each other through school and university, in flat prose full of unsaid things.",
+      "tags": [
+        "dialogue-heavy",
+        "intimate",
+        "romantic",
+        "minimalist"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.6,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.2,
+        "nostalgia": 0.5,
+        "pace": 0.4,
+        "intimacy": 1.0
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban",
+        "coastal"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "bok-circe",
+      "title": "Circe",
+      "creator": "Madeline Miller",
+      "year": 2018,
+      "category": "books",
+      "description": "The witch of Aiaia tells her own story at last, from a scorned childhood among gods through visitors, monsters, and motherhood, in a retelling that centres patience and anger.",
+      "tags": [
+        "lyrical",
+        "solo-journey",
+        "historical"
+      ],
+      "themes": [
+        {
+          "name": "identity",
+          "weight": 1.0
+        },
+        {
+          "name": "mother-daughter",
+          "weight": 0.6
+        },
+        {
+          "name": "exile",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.6,
+        "complexity": 0.6,
+        "darkness": 0.5,
+        "playfulness": 0.2,
+        "nostalgia": 0.7,
+        "pace": 0.4,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal",
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-the-overstory",
+      "title": "The Overstory",
+      "creator": "Richard Powers",
+      "year": 2018,
+      "category": "books",
+      "description": "Nine people are drawn, mostly without knowing it, into the long life of trees, in a braided novel that keeps widening its timescale until human plots look brief.",
+      "tags": [
+        "ensemble",
+        "philosophical",
+        "epic-scale",
+        "nonlinear"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.6,
+        "complexity": 0.9,
+        "darkness": 0.5,
+        "playfulness": 0.1,
+        "nostalgia": 0.6,
+        "pace": 0.3,
+        "intimacy": 0.3
+      },
+      "era": "era-2010s",
+      "setting": [
+        "wilderness",
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "bok-exhalation",
+      "title": "Exhalation",
+      "creator": "Ted Chiang",
+      "year": 2019,
+      "category": "books",
+      "description": "Nine stories treat ideas as plot: a time portal in Baghdad, software children raised over decades, a universe running on the pressure of lungs, each premise followed patiently to its end.",
+      "tags": [
+        "high-concept",
+        "philosophical",
+        "minimalist",
+        "futuristic",
+        "cerebral"
+      ],
+      "themes": [
+        {
+          "name": "time",
+          "weight": 1.0
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.5,
+        "complexity": 0.9,
+        "darkness": 0.4,
+        "playfulness": 0.1,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "otherworld",
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "bok-piranesi",
+      "title": "Piranesi",
+      "creator": "Susanna Clarke",
+      "year": 2020,
+      "category": "books",
+      "description": "A man lives happily in an endless house of halls, statues, and tides, keeping careful journals, until messages appear that suggest his world and his memory are not what he believes.",
+      "tags": [
+        "atmospheric",
+        "minimalist",
+        "philosophical",
+        "plot-twist"
+      ],
+      "themes": [
+        {
+          "name": "belonging",
+          "weight": 1.0
+        },
+        {
+          "name": "identity",
+          "weight": 0.6
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.3,
+        "playfulness": 0.2,
+        "nostalgia": 0.5,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-2020s",
+      "setting": [
+        "coastal",
+        "otherworld"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "bok-klara-and-the-sun",
+      "title": "Klara and the Sun",
+      "creator": "Kazuo Ishiguro",
+      "year": 2021,
+      "category": "books",
+      "description": "An artificial friend watches the street from a shop window and is chosen by a sick girl, learning human promises, bargains, and devotion with a solar powered literalness.",
+      "tags": [
+        "intimate",
+        "futuristic",
+        "lyrical",
+        "minimalist"
+      ],
+      "themes": [
+        {
+          "name": "technology-and-humanity",
+          "weight": 1.0
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.8,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.1,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.9
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "bok-tomorrow-x3",
+      "title": "Tomorrow, and Tomorrow, and Tomorrow",
+      "creator": "Gabrielle Zevin",
+      "year": 2022,
+      "category": "books",
+      "description": "Two friends who met over games in a hospital build studios, fall out, and return across thirty years, in a novel that treats making games as a way of loving people.",
+      "tags": [
+        "character-driven",
+        "nostalgic",
+        "ensemble",
+        "dialogue-heavy"
+      ],
+      "themes": [
+        {
+          "name": "friendship",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "love-and-longing",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.6,
+        "darkness": 0.4,
+        "playfulness": 0.6,
+        "nostalgia": 0.8,
+        "pace": 0.5,
+        "intimacy": 0.8
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "bok-project-hail-mary",
+      "title": "Project Hail Mary",
+      "creator": "Andy Weir",
+      "year": 2021,
+      "category": "books",
+      "description": "A teacher wakes on a spacecraft with no memory and two dead crewmates, and must science his way toward saving Earth, in problem solving chapters and an unlikely first contact.",
+      "tags": [
+        "high-concept",
+        "humorous",
+        "futuristic",
+        "solo-journey"
+      ],
+      "themes": [
+        {
+          "name": "survival",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.3,
+        "playfulness": 0.7,
+        "nostalgia": 0.3,
+        "pace": 0.8,
+        "intimacy": 0.6
+      },
+      "era": "era-2020s",
+      "setting": [
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-the-song-of-achilles",
+      "title": "The Song of Achilles",
+      "creator": "Madeline Miller",
+      "year": 2011,
+      "category": "books",
+      "description": "Patroclus narrates his life beside Achilles, from boyhood training to the beaches of Troy, in a retelling that makes a familiar war story hinge on devotion rather than glory.",
+      "tags": [
+        "lyrical",
+        "romantic",
+        "historical",
+        "epic-scale"
+      ],
+      "themes": [
+        {
+          "name": "love-and-longing",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.7,
+        "playfulness": 0.1,
+        "nostalgia": 0.7,
+        "pace": 0.5,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal",
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-station-eleven",
+      "title": "Station Eleven",
+      "creator": "Emily St. John Mandel",
+      "year": 2014,
+      "category": "books",
+      "description": "After a flu ends most of the world, a travelling symphony performs Shakespeare in Great Lakes towns, while timelines braid back to an actor who died on stage before it began.",
+      "tags": [
+        "nonlinear",
+        "lyrical",
+        "ensemble",
+        "atmospheric"
+      ],
+      "themes": [
+        {
+          "name": "survival",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.6,
+        "complexity": 0.7,
+        "darkness": 0.6,
+        "playfulness": 0.2,
+        "nostalgia": 0.7,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban",
+        "wilderness"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-braiding-sweetgrass",
+      "title": "Braiding Sweetgrass",
+      "creator": "Robin Wall Kimmerer",
+      "year": 2013,
+      "category": "books",
+      "description": "A botanist and member of the Citizen Potawatomi Nation braids essays about plants, gratitude, and reciprocity, moving between laboratory knowledge and Indigenous teaching with unusual gentleness.",
+      "tags": [
+        "lyrical",
+        "personal",
+        "hopeful",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "faith",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.2,
+        "warmth": 0.9,
+        "complexity": 0.5,
+        "darkness": 0.1,
+        "playfulness": 0.2,
+        "nostalgia": 0.6,
+        "pace": 0.2,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "wilderness",
+        "rural"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "bok-crying-in-h-mart",
+      "title": "Crying in H Mart",
+      "creator": "Michelle Zauner",
+      "year": 2021,
+      "category": "books",
+      "description": "A musician recalls her Korean mother, their fights and reconciliations, and learning to cook the dishes of her childhood after a cancer diagnosis, in grocery aisles and kitchen counters.",
+      "tags": [
+        "personal",
+        "lyrical",
+        "intimate",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "mother-daughter",
+          "weight": 1.0
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.6,
+        "playfulness": 0.2,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 1.0
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-the-anthropocene-reviewed",
+      "title": "The Anthropocene Reviewed",
+      "creator": "John Green",
+      "year": 2021,
+      "category": "books",
+      "description": "Essays rate everything from Diet Dr Pepper to cholera on a five star scale, using the joke format to write honestly about wonder, anxiety, and paying attention on purpose.",
+      "tags": [
+        "personal",
+        "humorous",
+        "lyrical",
+        "hopeful"
+      ],
+      "themes": [
+        {
+          "name": "memory",
+          "weight": 1.0
+        },
+        {
+          "name": "mortality",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.8,
+        "complexity": 0.5,
+        "darkness": 0.3,
+        "playfulness": 0.6,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 0.8
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban",
+        "domestic"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "bok-a-gentleman-in-moscow",
+      "title": "A Gentleman in Moscow",
+      "creator": "Amor Towles",
+      "year": 2016,
+      "category": "books",
+      "description": "A count sentenced to live inside a grand hotel builds a full life within its walls across decades of Soviet history, through friendships, a surrogate daughter, and impeccable manners.",
+      "tags": [
+        "character-driven",
+        "historical",
+        "hopeful",
+        "comfort"
+      ],
+      "themes": [
+        {
+          "name": "belonging",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "father-son",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.9,
+        "complexity": 0.5,
+        "darkness": 0.3,
+        "playfulness": 0.5,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "domestic",
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-the-name-of-the-wind",
+      "title": "The Name of the Wind",
+      "creator": "Patrick Rothfuss",
+      "year": 2007,
+      "category": "books",
+      "description": "An innkeeper who was once a famous arcanist tells his life story over one day, from a travelling troupe childhood to a university where naming, music, and recklessness intertwine.",
+      "tags": [
+        "lyrical",
+        "solo-journey",
+        "epic-scale",
+        "character-driven"
+      ],
+      "themes": [
+        {
+          "name": "coming-of-age",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "grief-and-loss",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.6,
+        "complexity": 0.7,
+        "darkness": 0.5,
+        "playfulness": 0.4,
+        "nostalgia": 0.6,
+        "pace": 0.5,
+        "intimacy": 0.7
+      },
+      "era": "era-2000s",
+      "setting": [
+        "rural",
+        "otherworld"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "bok-just-kids",
+      "title": "Just Kids",
+      "creator": "Patti Smith",
+      "year": 2010,
+      "category": "books",
+      "description": "Two young artists share cheap rooms, pawned books, and big ambitions in 1970s New York, in a memoir of friendship written after fame separated their paths but not their bond.",
+      "tags": [
+        "personal",
+        "lyrical",
+        "nostalgic",
+        "raw"
+      ],
+      "themes": [
+        {
+          "name": "friendship",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "coming-of-age",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.4,
+        "playfulness": 0.3,
+        "nostalgia": 0.9,
+        "pace": 0.3,
+        "intimacy": 0.9
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "res-noma",
+      "title": "Noma",
+      "creator": "Rene Redzepi",
+      "year": 2003,
+      "category": "restaurants",
+      "description": "A Copenhagen dining room built around Nordic foraging, fermentation, and seasons, where a meal might move from live herbs to mould cured sauces across a long, quiet tasting menu.",
+      "tags": [
+        "experimental",
+        "sensory",
+        "minimalist",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.7,
+        "warmth": 0.5,
+        "complexity": 0.9,
+        "darkness": 0.2,
+        "playfulness": 0.6,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal",
+        "wilderness"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "res-osteria-francescana",
+      "title": "Osteria Francescana",
+      "creator": "Massimo Bottura",
+      "year": 1995,
+      "category": "restaurants",
+      "description": "In Modena, classic Italian dishes are taken apart and rebuilt as jokes, memories, and arguments about tradition, served in a calm room where every plate tells a specific story.",
+      "tags": [
+        "experimental",
+        "sensory",
+        "nostalgic",
+        "humorous"
+      ],
+      "themes": [
+        {
+          "name": "creativity",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.8,
+        "complexity": 0.8,
+        "darkness": 0.1,
+        "playfulness": 0.9,
+        "nostalgia": 0.8,
+        "pace": 0.3,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-el-celler-de-can-roca",
+      "title": "El Celler de Can Roca",
+      "creator": "Girona, Spain",
+      "year": 1986,
+      "category": "restaurants",
+      "description": "Three brothers, a chef, a sommelier, and a pastry chef, run a Girona dining room where Catalan memory, perfume, and play meet in courses paced like a family conversation.",
+      "tags": [
+        "sensory",
+        "lyrical",
+        "ensemble",
+        "polished"
+      ],
+      "themes": [
+        {
+          "name": "family-bonds",
+          "weight": 1.0
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.9,
+        "complexity": 0.8,
+        "darkness": 0.1,
+        "playfulness": 0.5,
+        "nostalgia": 0.7,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "res-sukiyabashi-jiro",
+      "title": "Sukiyabashi Jiro",
+      "creator": "Jiro Ono",
+      "year": 1965,
+      "category": "restaurants",
+      "description": "A ten seat counter in a Tokyo subway station serving an omakase of exacting simplicity, where rice temperature, timing, and decades of repetition are the entire luxury on offer.",
+      "tags": [
+        "minimalist",
+        "classic-form",
+        "handmade",
+        "challenging"
+      ],
+      "themes": [
+        {
+          "name": "creativity",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.4,
+        "complexity": 0.5,
+        "darkness": 0.1,
+        "playfulness": 0.0,
+        "nostalgia": 0.7,
+        "pace": 0.4,
+        "intimacy": 1.0
+      },
+      "era": "era-pre70",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-le-bernardin",
+      "title": "Le Bernardin",
+      "creator": "Midtown, New York",
+      "year": 1986,
+      "category": "restaurants",
+      "description": "A serene Manhattan room devoted almost entirely to fish, cooked barely or not at all, sauced at the table, in a style that treats restraint as the highest form of confidence.",
+      "tags": [
+        "polished",
+        "classic-form",
+        "minimalist",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.6,
+        "complexity": 0.7,
+        "darkness": 0.1,
+        "playfulness": 0.2,
+        "nostalgia": 0.5,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-pujol",
+      "title": "Pujol",
+      "creator": "Enrique Olvera",
+      "year": 2000,
+      "category": "restaurants",
+      "description": "Mexico City tasting menus move from street snack reworkings to a mole aged for years and refreshed daily, treating corn, chiles, and memory as a single continuous cuisine.",
+      "tags": [
+        "sensory",
+        "historical",
+        "experimental",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.8,
+        "complexity": 0.8,
+        "darkness": 0.2,
+        "playfulness": 0.5,
+        "nostalgia": 0.8,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "res-alinea",
+      "title": "Alinea",
+      "creator": "Grant Achatz",
+      "year": 2005,
+      "category": "restaurants",
+      "description": "A Chicago room where courses arrive as centrepieces, balloons of apple taffy, and desserts painted on the table itself, theatre built on rigorous technique and a chef's rebuilt palate.",
+      "tags": [
+        "experimental",
+        "maximalist",
+        "sensory",
+        "high-concept"
+      ],
+      "themes": [
+        {
+          "name": "creativity",
+          "weight": 1.0
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.5,
+        "complexity": 0.9,
+        "darkness": 0.2,
+        "playfulness": 0.9,
+        "nostalgia": 0.3,
+        "pace": 0.5,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-the-french-laundry",
+      "title": "The French Laundry",
+      "creator": "Thomas Keller",
+      "year": 1994,
+      "category": "restaurants",
+      "description": "A stone cottage in Napa serving French inflected tasting menus of many small courses, famous for precision, garden produce, and a service style that aims to feel like being hosted.",
+      "tags": [
+        "polished",
+        "classic-form",
+        "sensory",
+        "comfort"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.8,
+        "darkness": 0.1,
+        "playfulness": 0.4,
+        "nostalgia": 0.7,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-90s",
+      "setting": [
+        "rural"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "res-eleven-madison-park",
+      "title": "Eleven Madison Park",
+      "creator": "Daniel Humm",
+      "year": 1998,
+      "category": "restaurants",
+      "description": "A grand Art Deco dining room in Manhattan that reinvented itself as plant based, serving vegetables with the ceremony and ambition usually reserved for meat, in long, gracious courses.",
+      "tags": [
+        "polished",
+        "minimalist",
+        "sensory",
+        "ensemble"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.7,
+        "darkness": 0.1,
+        "playfulness": 0.4,
+        "nostalgia": 0.5,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-dishoom",
+      "title": "Dishoom",
+      "creator": "Shoreditch, London",
+      "year": 2010,
+      "category": "restaurants",
+      "description": "Bombay cafe nostalgia recreated in London, with bacon naan rolls at breakfast, black daal that cooks for a day, and rooms full of ceiling fans, photographs, and unhurried queues.",
+      "tags": [
+        "comfort",
+        "nostalgic",
+        "communal",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.9,
+        "complexity": 0.3,
+        "darkness": 0.1,
+        "playfulness": 0.6,
+        "nostalgia": 0.8,
+        "pace": 0.5,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-franklin-barbecue",
+      "title": "Franklin Barbecue",
+      "creator": "East Austin, Austin",
+      "year": 2009,
+      "category": "restaurants",
+      "description": "An Austin barbecue joint where people queue from morning for brisket cooked overnight over oak, sold until it runs out, with picnic tables, sweet tea, and no shortcuts taken.",
+      "tags": [
+        "handmade",
+        "comfort",
+        "communal",
+        "raw"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.9,
+        "complexity": 0.2,
+        "darkness": 0.1,
+        "playfulness": 0.5,
+        "nostalgia": 0.6,
+        "pace": 0.2,
+        "intimacy": 0.5
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-katzs-delicatessen",
+      "title": "Katz's Delicatessen",
+      "creator": "Lower East Side, New York",
+      "year": null,
+      "category": "restaurants",
+      "description": "A Lower East Side deli of hand carved pastrami on rye, ticket stubs, shouted orders, and tables where films were shot, serving abundance as a New York tradition since long before trends.",
+      "tags": [
+        "nostalgic",
+        "communal",
+        "maximalist",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.2,
+        "darkness": 0.1,
+        "playfulness": 0.6,
+        "nostalgia": 0.9,
+        "pace": 0.6,
+        "intimacy": 0.3
+      },
+      "era": "era-pre70",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.9
+    },
+    {
+      "id": "res-st-john",
+      "title": "St. John",
+      "creator": "Clerkenwell, London",
+      "year": 1994,
+      "category": "restaurants",
+      "description": "A white walled London dining room famous for nose to tail cooking, roast marrow bones, and Eccles cakes, where offal is treated with the respect other kitchens reserve for fillet.",
+      "tags": [
+        "minimalist",
+        "raw",
+        "historical",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "nature",
+          "weight": 0.6
+        },
+        {
+          "name": "survival",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.6,
+        "complexity": 0.4,
+        "darkness": 0.3,
+        "playfulness": 0.4,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-90s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.6
+    },
+    {
+      "id": "res-chez-panisse",
+      "title": "Chez Panisse",
+      "creator": "Berkeley, California",
+      "year": 1971,
+      "category": "restaurants",
+      "description": "The Berkeley restaurant that taught America to shop at farmers markets first and write the menu second, serving one fixed dinner nightly in a shingled dining room above a cafe.",
+      "tags": [
+        "handmade",
+        "communal",
+        "nostalgic",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.9,
+        "complexity": 0.4,
+        "darkness": 0.1,
+        "playfulness": 0.3,
+        "nostalgia": 0.7,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "res-central",
+      "title": "Central",
+      "creator": "Lima, Peru",
+      "year": 2008,
+      "category": "restaurants",
+      "description": "A Lima tasting menu organised by altitude, from below sea level to the high Andes, where each course is an ecosystem rendered in tubers, algae, and unfamiliar textures.",
+      "tags": [
+        "experimental",
+        "sensory",
+        "high-concept",
+        "visual-first",
+        "cerebral"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.6,
+        "warmth": 0.5,
+        "complexity": 0.9,
+        "darkness": 0.1,
+        "playfulness": 0.5,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal",
+        "wilderness"
+      ],
+      "popularity": 0.6
+    },
+    {
+      "id": "res-asador-etxebarri",
+      "title": "Asador Etxebarri",
+      "creator": "Atxondo, Spain",
+      "year": 1990,
+      "category": "restaurants",
+      "description": "In a Basque village, nearly everything, from caviar to ice cream, passes over custom grills and house made charcoal, in a quiet room where smoke is the only seasoning that matters.",
+      "tags": [
+        "minimalist",
+        "handmade",
+        "sensory",
+        "raw"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.1,
+        "playfulness": 0.2,
+        "nostalgia": 0.6,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-90s",
+      "setting": [
+        "rural",
+        "wilderness"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "res-den",
+      "title": "Den",
+      "creator": "Jimbocho, Tokyo",
+      "year": 2007,
+      "category": "restaurants",
+      "description": "A playful Tokyo kaiseki counter where the chef serves a salad in a famous fast food box and a monaka with a message, warmth and jokes carrying serious technique lightly.",
+      "tags": [
+        "humorous",
+        "sensory",
+        "experimental",
+        "communal"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.9,
+        "complexity": 0.6,
+        "darkness": 0.1,
+        "playfulness": 0.9,
+        "nostalgia": 0.4,
+        "pace": 0.4,
+        "intimacy": 0.9
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "res-dhamaka",
+      "title": "Dhamaka",
+      "creator": "Lower East Side, New York",
+      "year": 2021,
+      "category": "restaurants",
+      "description": "A loud, joyful Essex Market room serving the regional Indian dishes New York rarely saw, goat neck, whole fish, and chiles used without apology, in portions meant for the table.",
+      "tags": [
+        "raw",
+        "sensory",
+        "maximalist",
+        "communal"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "memory",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.9,
+        "warmth": 0.8,
+        "complexity": 0.4,
+        "darkness": 0.2,
+        "playfulness": 0.6,
+        "nostalgia": 0.5,
+        "pace": 0.6,
+        "intimacy": 0.3
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "res-lou-malnatis",
+      "title": "Lou Malnati's Pizzeria",
+      "creator": "Lincoln Park, Chicago",
+      "year": 1971,
+      "category": "restaurants",
+      "description": "Chicago deep dish baked in seasoned pans, with a buttery crust, chunky tomatoes, and cheese under the sauce, served in family rooms where the recipe is a civic argument.",
+      "tags": [
+        "comfort",
+        "communal",
+        "classic-form",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.9,
+        "complexity": 0.2,
+        "darkness": 0.0,
+        "playfulness": 0.5,
+        "nostalgia": 0.8,
+        "pace": 0.4,
+        "intimacy": 0.5
+      },
+      "era": "era-70s-80s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.8
+    },
+    {
+      "id": "res-tartine-bakery",
+      "title": "Tartine Bakery",
+      "creator": "Mission District, San Francisco",
+      "year": 2002,
+      "category": "restaurants",
+      "description": "A Mission bakery queue for morning buns, country loaves with dark crusts, and lemon tarts, where Chad Robertson's bread program turned a neighbourhood cafe into a pilgrimage for bakers.",
+      "tags": [
+        "handmade",
+        "comfort",
+        "sensory",
+        "nostalgic"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.3,
+        "warmth": 0.9,
+        "complexity": 0.3,
+        "darkness": 0.0,
+        "playfulness": 0.4,
+        "nostalgia": 0.7,
+        "pace": 0.3,
+        "intimacy": 0.7
+      },
+      "era": "era-2000s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.7
+    },
+    {
+      "id": "res-hawker-chan",
+      "title": "Hawker Chan",
+      "creator": "Chinatown, Singapore",
+      "year": 2009,
+      "category": "restaurants",
+      "description": "A Singapore hawker stall serving soya sauce chicken rice at hawker prices that earned global attention, proof that a single dish, repeated perfectly in a food centre, can carry a reputation.",
+      "tags": [
+        "minimalist",
+        "comfort",
+        "handmade",
+        "classic-form"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        },
+        {
+          "name": "ambition",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.1,
+        "darkness": 0.0,
+        "playfulness": 0.3,
+        "nostalgia": 0.6,
+        "pace": 0.7,
+        "intimacy": 0.2
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.6
+    },
+    {
+      "id": "res-septime",
+      "title": "Septime",
+      "creator": "11th Arrondissement, Paris",
+      "year": 2011,
+      "category": "restaurants",
+      "description": "A relaxed Paris dining room with a carte blanche menu built on vegetables, natural wine, and no waste habits, where fine dining formality is traded for light wood and ease.",
+      "tags": [
+        "minimalist",
+        "sensory",
+        "polished",
+        "handmade"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.1,
+        "playfulness": 0.4,
+        "nostalgia": 0.4,
+        "pace": 0.3,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "res-cosme",
+      "title": "Cosme",
+      "creator": "Flatiron District, New York",
+      "year": 2014,
+      "category": "restaurants",
+      "description": "A sleek Manhattan room for contemporary Mexican cooking, corn husk meringue, duck carnitas for the table, and mezcal, presenting familiar flavours with gallery level plating and warmth.",
+      "tags": [
+        "polished",
+        "sensory",
+        "minimalist",
+        "communal"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "city-life",
+          "weight": 0.6
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.5,
+        "darkness": 0.1,
+        "playfulness": 0.5,
+        "nostalgia": 0.6,
+        "pace": 0.4,
+        "intimacy": 0.6
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "res-gaggan-anand",
+      "title": "Gaggan Anand Restaurant",
+      "creator": "Bangkok, Thailand",
+      "year": 2019,
+      "category": "restaurants",
+      "description": "A Bangkok chef's counter where an emoji menu, rock music, and courses eaten with hands turn progressive Indian cooking into a performance the diners are part of, course by course.",
+      "tags": [
+        "experimental",
+        "maximalist",
+        "humorous",
+        "sensory"
+      ],
+      "themes": [
+        {
+          "name": "creativity",
+          "weight": 1.0
+        },
+        {
+          "name": "friendship",
+          "weight": 0.6
+        },
+        {
+          "name": "technology-and-humanity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.8,
+        "warmth": 0.7,
+        "complexity": 0.8,
+        "darkness": 0.1,
+        "playfulness": 1.0,
+        "nostalgia": 0.3,
+        "pace": 0.6,
+        "intimacy": 0.7
+      },
+      "era": "era-2020s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    },
+    {
+      "id": "res-mirazur",
+      "title": "Mirazur",
+      "creator": "Mauro Colagreco",
+      "year": 2006,
+      "category": "restaurants",
+      "description": "A glass dining room above the Mediterranean in Menton, serving gardens, sea, and mountains in lunar planted courses, where the view and the vegetables share top billing.",
+      "tags": [
+        "sensory",
+        "lyrical",
+        "polished",
+        "visual-first"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "belonging",
+          "weight": 0.6
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.7,
+        "complexity": 0.8,
+        "darkness": 0.1,
+        "playfulness": 0.4,
+        "nostalgia": 0.6,
+        "pace": 0.2,
+        "intimacy": 0.8
+      },
+      "era": "era-2010s",
+      "setting": [
+        "coastal"
+      ],
+      "popularity": 0.6
+    },
+    {
+      "id": "res-blue-hill-stone-barns",
+      "title": "Blue Hill at Stone Barns",
+      "creator": "Pocantico Hills, New York",
+      "year": 2004,
+      "category": "restaurants",
+      "description": "Dinner inside a working farm in the Hudson Valley, where courses arrive without a menu, vegetables are bred for flavour on site, and the meal doubles as an argument about farming.",
+      "tags": [
+        "sensory",
+        "handmade",
+        "experimental",
+        "communal"
+      ],
+      "themes": [
+        {
+          "name": "nature",
+          "weight": 1.0
+        },
+        {
+          "name": "food-as-love",
+          "weight": 0.6
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.8,
+        "complexity": 0.7,
+        "darkness": 0.1,
+        "playfulness": 0.5,
+        "nostalgia": 0.5,
+        "pace": 0.2,
+        "intimacy": 0.7
+      },
+      "era": "era-2000s",
+      "setting": [
+        "rural"
+      ],
+      "popularity": 0.6
+    },
+    {
+      "id": "res-the-chairman",
+      "title": "The Chairman",
+      "creator": "Central, Hong Kong",
+      "year": 2009,
+      "category": "restaurants",
+      "description": "A Hong Kong dining room devoted to Cantonese classics cooked with exceptional ingredients and no fusion gestures, famous for steamed crab with aged wine sauce and quietly exact technique.",
+      "tags": [
+        "classic-form",
+        "sensory",
+        "polished",
+        "communal"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "time",
+          "weight": 0.6
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.5,
+        "warmth": 0.7,
+        "complexity": 0.6,
+        "darkness": 0.1,
+        "playfulness": 0.3,
+        "nostalgia": 0.8,
+        "pace": 0.4,
+        "intimacy": 0.7
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.3
+    },
+    {
+      "id": "res-odette",
+      "title": "Odette",
+      "creator": "City Hall, Singapore",
+      "year": 2015,
+      "category": "restaurants",
+      "description": "A pastel dining room inside Singapore's National Gallery serving French courses named for the chef's grandmother, where elegance is personal and the bread course arrives like a ceremony.",
+      "tags": [
+        "polished",
+        "sensory",
+        "lyrical",
+        "intimate"
+      ],
+      "themes": [
+        {
+          "name": "food-as-love",
+          "weight": 1.0
+        },
+        {
+          "name": "family-bonds",
+          "weight": 0.6
+        },
+        {
+          "name": "creativity",
+          "weight": 0.6
+        }
+      ],
+      "attributes": {
+        "intensity": 0.4,
+        "warmth": 0.8,
+        "complexity": 0.7,
+        "darkness": 0.1,
+        "playfulness": 0.4,
+        "nostalgia": 0.6,
+        "pace": 0.2,
+        "intimacy": 0.9
+      },
+      "era": "era-2010s",
+      "setting": [
+        "urban"
+      ],
+      "popularity": 0.4
+    }
+  ]
+}

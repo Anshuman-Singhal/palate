@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palate, a taste engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="container masthead-inner">
+    <a class="wordmark" href="/">Palate<span class="wordmark-dot" aria-hidden="true"></span></a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#view-pick">Catalog</a>
+      <a href="#view-recs">Your Picks</a>
+      <a href="#view-card">Taste Card</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <noscript><p class="notice">Palate needs JavaScript to build your taste profile. The catalog and the card are computed live in your browser session.</p></noscript>
+
+  <!-- View 1: Pick -->
+  <section id="view-pick" class="view">
+    <div class="hero">
+      <div class="hero-main">
+        <p class="eyebrow">A taste engine</p>
+        <h1 class="display-lg">Name what you <em>love</em>,<br>get picks that know why.</h1>
+      </div>
+      <div class="hero-side">
+        <p class="body-lg">Love 5 to 15 pieces from the catalog: films, records, books, and rooms worth eating in. Palate reads the shape of your taste and hands back twelve picks, each with its reasons showing.</p>
+      </div>
+    </div>
+
+    <div class="pick-head">
+      <h2 class="display-sm">The catalog, as a gallery</h2>
+      <p class="body-md muted">Every piece is numbered and stays numbered. Love the ones that are yours.</p>
+    </div>
+
+    <div class="progress-wrap" aria-live="polite">
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      <p id="progress-label" class="mono-sm">0 OF 5 TO BEGIN</p>
+    </div>
+
+    <div class="filter-row">
+      <label class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#968A7D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="20" y2="20"></line></svg>
+        <input id="search-input" type="search" placeholder="Search titles, creators, places" aria-label="Search the catalog">
+        <button id="search-clear" class="clear-btn" type="button" hidden>Clear</button>
+      </label>
+      <div class="filters" role="group" aria-label="Category filters">
+        <button type="button" class="filter is-active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="movies">Movies</button>
+        <button type="button" class="filter" data-filter="albums">Albums</button>
+        <button type="button" class="filter" data-filter="books">Books</button>
+        <button type="button" class="filter" data-filter="restaurants">Restaurants</button>
+      </div>
+    </div>
+    <p id="count-line" class="mono-sm count-line">128 PIECES · 0 LOVED</p>
+    <p id="resume-line" class="body-sm muted" hidden></p>
+
+    <div id="catalog-grid" class="catalog-grid"></div>
+    <div id="catalog-empty" class="empty-state" hidden>
+      <p class="empty-line">Nothing in the gallery matches that search.</p>
+      <button id="clear-filters" type="button" class="text-action">Clear filters</button>
+    </div>
+
+    <div class="bottom-bar">
+      <p id="tray-line" class="body-md">You have loved 0 pieces. Pick 5 more to build your profile.</p>
+      <div class="tray-actions">
+        <span id="tray-chips" class="tray-chips"></span>
+        <button id="build-btn" type="button" class="btn-primary" disabled>Read my palate</button>
+      </div>
+    </div>
+    <p id="nudge-line" class="body-sm muted"></p>
+  </section>
+
+  <!-- View 2: Recommendations -->
+  <section id="view-recs" class="view" hidden>
+    <div class="hero">
+      <div class="hero-main">
+        <p class="eyebrow">Your picks</p>
+        <h2 class="display-md">Handed across the counter</h2>
+      </div>
+      <div class="hero-side">
+        <p id="recs-summary" class="body-lg"></p>
+      </div>
+    </div>
+    <div id="recs-groups"></div>
+    <div class="recs-actions">
+      <button id="see-card-btn" type="button" class="btn-primary">See my taste card</button>
+      <button id="start-over-btn" type="button" class="text-action">Start again</button>
+    </div>
+  </section>
+
+  <!-- View 3: Card -->
+  <section id="view-card" class="view card-section" hidden>
+    <div id="card-slot"></div>
+    <div class="card-actions">
+      <button id="copy-link-btn" type="button" class="btn-primary">Share this card</button>
+      <button id="print-btn" type="button" class="btn-secondary">Print or save PDF</button>
+      <button id="start-over-btn-2" type="button" class="text-action">Start again</button>
+    </div>
+    <p id="copy-confirm" class="caption success-text" hidden>Link copied. Your card is live at the address above.</p>
+    <label class="share-field-label" for="share-field">Share link</label>
+    <input id="share-field" class="share-field mono-sm" type="text" readonly>
+    <p class="caption muted">This link contains only the titles you picked. Anyone with the link sees the same card.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span class="wordmark wordmark-sm">Palate<span class="wordmark-dot" aria-hidden="true"></span></span>
+    <p class="caption muted">Palate is a taste engine. Name what you love, get picks that know why.</p>
+    <p class="mono-sm muted">Built as a portfolio piece · 2026</p>
+  </div>
+</footer>
+
+<script src="/vocab-display.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
